@@ -1,0 +1,9 @@
+2-
+a) Espero que acoteça um erro, pois o texto "Soma = %d\n" o %d vai esperar a entrada de um inteiro que no caso seria o 100 e sua subtração, mas como a subtração nao tem um número para subtrair ele não vai ter um inteiro que seria o resultado da conta para printar.
+b) 100 é int, "10.1" é str
+c)error: invalid operands to binary - (have ‘int’ and ‘char *’)
+    5 |         printf("%d\n", 100 -"10");
+      |                            ^
+      |                            |
+      |                            char *
+Deu erro porque o tipo char não aceita a operação de subtração.

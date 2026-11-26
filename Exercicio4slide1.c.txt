@@ -1,0 +1,20 @@
+//Exercicio 4
+#include <stdio.h>
+int main(){
+    float vel;
+    float mhp = 1.6;
+    printf("Escreva a velocidade em mhp: ");
+    scanf("%f", &vel);
+    float velkph = vel*mhp;
+    printf("%.2f\n",velkph);
+    if (velkph >= 80 && velkph<=100){
+        printf("MANTENHA");
+    }
+  else if(velkph<80){
+    printf("ACELERE");
+  }
+  else if(velkph>100){
+    printf("DESACELERE");
+  }
+  return 0;
+}

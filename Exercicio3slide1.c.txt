@@ -1,0 +1,14 @@
+//Exercício3
+#include <stdio.h>
+int main(){
+    float prec;
+    float dol = 3.17;
+    printf("Escreva o valor do celular em dólares: ");
+    scanf("%f", &prec);
+    float precreal = prec*dol;
+    printf("%f\n",precreal);
+    if (precreal < 1000){
+        printf("BOM NEGÓCIO");
+    }
+  return 0;
+}

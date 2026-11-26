@@ -1,0 +1,3 @@
+1-
+a) tipo de dados é a característica dele, como sua etiqueta
+b) serve para o programa saber como proceder com a variável acelerando o processamento do programa no computado

@@ -1,0 +1,18 @@
+//Exercicio 6
+#include <stdio.h>
+int main(){
+int n;
+  int quad;
+  int soma = 0;
+  printf("Escreva a quantidade de termos: ");
+  scanf("%d",&n);
+  int cont = 1;
+  while (cont <=n){
+    quad = cont*cont;
+    soma+=quad;
+    cont++;
+    
+  }
+  printf("%d",soma);
+  return 0;
+}

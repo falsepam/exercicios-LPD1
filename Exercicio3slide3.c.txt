@@ -1,0 +1,67 @@
+#include <stdio.h>
+
+int main(){
+    char temps[50];
+    char val;
+    char i;
+    char cont = 0;
+    short soma = 0;
+    char media;
+    for(i = 0;i!=50;i++){
+        printf("Escreva uma temperatura entre -100 e 100: ");
+        scanf("%hhd", &val);
+        soma+=val;
+        temps[i] = val;
+    }
+    media = soma/50;
+    for(i = 0;i!=50;i++){
+        if(temps[i]>media){
+            cont ++;
+        }
+    }
+    printf("A soma foi no total de %hd e a quantidade de temperaturas acima da média de %hhd foram de %hd", soma, media, cont);
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+/*(#include <stdio.h>
+
+int main(){
+    char temps[50];
+    char val;
+    char i;
+    char cont = 0;
+    short soma = 0;
+    char media;
+    for(i = 0;i!=50;i++){
+        printf("Escreva uma temperatura entre -100 e 100: ");
+        scanf("%hhd", &val); 
+        if(val<=(-100) || val>=100){
+            printf("Tente novamente, houve um erro no seu valor digitado");
+            continue;
+            i = i -1;
+        }
+        else{
+            soma+=val;
+            temps[i] = val;
+
+        }
+    }
+    media = soma/50;
+    for(i = 0;i!=50;i++){
+        if(temps[i]>media){
+            cont ++;
+        }
+    }
+    printf("A soma foi no total de %hd e a quantidade de temperaturas acima da média de %hhd foram de %hd", soma, media, cont);
+    return 0;
+}
+*/
+
