@@ -1,4 +1,4 @@
-//Exercicio1//
+//Exercicio1
 
 #include <stdio.h>
 #include <stdbool.h>
@@ -22,7 +22,7 @@ void main(){
 	printf("%d", eh_primo(num));
 }
 
-//Exercicio2//
+//Exercicio2
 
 #include <stdio.h>
 #include <stdbool.h>
