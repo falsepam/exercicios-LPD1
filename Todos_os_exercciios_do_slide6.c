@@ -38,7 +38,8 @@ void remover(int lista[],int I){
         if(x<= 4){
              lista[x] = lista[x+1];
         }
-    }    
+    } 
+    lista[4] = 0;
 }   
 
 void main(){
