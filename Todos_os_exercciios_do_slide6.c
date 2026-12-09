@@ -70,3 +70,29 @@ void main(){
 
 //Exercicio 3
 
+#include <stdio.h>
+
+void medias(int vet[], int cont){
+    int media;
+    for(int i = 0; i<=cont; i= i +2){
+        media = (vet[i] + vet[i+1])/2;
+        vet[i] = media;
+        }
+        
+}
+
+
+void main(){
+    int vet[12];int n;int cont = 0;
+    for(int x=0; x<12; x++){
+        printf("Escreva uma média: ");
+        scanf("%d", &n);
+        vet[x] = n;
+            cont ++;
+    }
+    medias(vet, cont);
+    printf("As médias bimestrais foram: ");
+    for(int x=0; x<cont; x+=2){
+        printf("%d ",vet[x]);
+    }
+}
