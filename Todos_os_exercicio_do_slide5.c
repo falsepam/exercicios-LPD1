@@ -98,3 +98,36 @@ void main(){
     Compra(pont1,pont2,compras);
     printf("O valor da conta 1 ficou %d e o valor da conta 2 %d", conta1,conta2);
 }
+
+
+/*
+4.
+Crie uma função troca que receba dois ponteiros para inteiros p1 e p2 e troque os conteúdos por eles apontados:
+
+int x=10, y=20;
+troca(&x, &y);              // definir essa funcao
+printf("%d %d\n", x, y);    // 20 10
+*/
+
+#include <stdio.h>
+void Troca(int* val1, int* val2){
+    int caixa1 = *val1;
+    int caixa2 = *val2;
+    *val2 = caixa1;
+    *val1 = caixa2;
+}
+
+void main(){
+    int valor1;
+    int valor2;
+    int* pont1;
+    int* pont2;
+    printf("Escreva o valor 1:");
+    scanf("%d",&valor1);
+    printf("Escreva o valor 2:");
+    scanf("%d",&valor2);
+    pont1 = &valor1;
+    pont2 = &valor2;
+    Troca(pont1,pont2);
+    printf("O valor 1 ficou %d e o valor 2 ficou %d", valor1,valor2);
+}
