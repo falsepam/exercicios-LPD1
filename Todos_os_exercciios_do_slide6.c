@@ -20,7 +20,7 @@ double media(int lista[], int n){
 }
 
 int main(){
-    int xs[100]; int n = 0;int* p= &xs;
+    int xs[100]; int n = 0;
     printf("Escreva um número n de termos a serem postos no vetor que não ultrapasse 100: ");
     scanf("%d",&n);
     preenche(xs, n);
